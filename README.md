@@ -3,8 +3,8 @@ Group 11
 # Project Cycle 2
 
 ## Group Information
-- Group number: ＿
-- Members: ＿、＿、＿
+- Group number: 11
+- Members: 113370213柯欣妤、113370238鍾訓弘、112370128陳冠維
 
 ## Dataset
 - YRBS_2007.csv
