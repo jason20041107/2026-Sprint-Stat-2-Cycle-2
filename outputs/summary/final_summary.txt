@@ -1,0 +1,20 @@
+
+Project Cycle 2 Final Summary
+
+Research Questions:
+1. Is the proportion of students who felt sad or hopeless different from 0.30?
+2. Is the mean BMIPCT significantly different from 65?
+
+Main Results:
+- SadOrHopeless:
+  sample proportion = 0.3000
+  95% CI = (0.2923, 0.3076)
+  p-value = 0.9926
+
+- BMIPCT:
+  sample mean = 64.8207
+  95% CI = (64.3487, 65.2926)
+  p-value = 0.4564
+
+Conclusion:
+Neither the proportion of SadOrHopeless nor the mean BMIPCT was significantly different from its benchmark value.
